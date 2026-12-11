@@ -60,3 +60,24 @@ The CFPB database is not a representative sample of all consumers or complaints.
 - `06_Reports/statistical_results.csv`: numerical results for main and sensitivity analyses.
 
 The aggregate notebook reproduces statistical results, not full row-level profiling. The original profiling notebook and collection log should be added by the analyst after completing local validation. Raw data can be obtained from the CFPB source; database snapshots may change. SQL, Power BI and adjusted modelling are possible future extensions, not completed deliverables.
+## Data Visualisations
+
+### 1. Annual Complaint Volume
+
+![Complaint Volume](05_Visualisations/01_Complaint_Volume.png)
+
+### 2. Response Timeliness vs Reported Relief
+
+![Response vs Relief](05_Visualisations/02_Response_vs_Relief.png)
+
+### 3. Complaint Outcome Distribution
+
+![Complaint Outcomes](05_Visualisations/03_Complaint_Outcomes.png)
+
+### 4. Reported Relief by Response Timeliness
+
+![Conditional Relief Rates](05_Visualisations/04_Conditional_Relief_Rates.png)
+
+### 5. Sensitivity Analysis
+
+![Sensitivity Analysis](05_Visualisations/05_Sensitivity_Analysis.png)
